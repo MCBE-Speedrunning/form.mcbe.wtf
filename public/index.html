@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft Leaderboard Request Form</title>
+    <meta content="Minecraft Leaderboard Request Form" property="og:title" />
+    <meta
+      content="A form for submitting new minecraft games and maps to speedrun.com"
+      name="description"
+    />
+    <meta
+      content="A form for submitting new minecraft games and maps to speedrun.com"
+      property="og:description"
+    />
+    <meta content="en_US" property="og:locale" />
+    <meta content="Minecraft speedrunning form" property="og:site_name" />
+    <meta content="#199C77" name="theme-color" />
+    <style>
+      *,
+      ::before,
+      ::after {
+        --tw-ring-offset-shadow: 0 0 #0000;
+        --tw-ring-shadow: 0 0 #0000;
+        --tw-shadow: 0 0 #0000;
+        --tw-shadow-colored: 0 0 #0000;
+      }
+      ::backdrop {
+        --tw-ring-offset-shadow: 0 0 #0000;
+        --tw-ring-shadow: 0 0 #0000;
+        --tw-shadow: 0 0 #0000;
+        --tw-shadow-colored: 0 0 #0000;
+      }
+      *,
+      ::before,
+      ::after {
+        --tw-ring-inset: var(--tw-empty, /*!*/ /*!*/);
+        --tw-ring-offset-width: 0px;
+        --tw-ring-offset-color: rgba(255, 255, 255, 1);
+        --tw-ring-color: rgba(59, 130, 246, var(--tw-ring-opacity));
+        --tw-ring-opacity: 0.5;
+      }
+      ::backdrop {
+        --tw-ring-inset: var(--tw-empty, /*!*/ /*!*/);
+        --tw-ring-offset-width: 0px;
+        --tw-ring-offset-color: rgba(255, 255, 255, 1);
+        --tw-ring-color: rgba(59, 130, 246, var(--tw-ring-opacity));
+        --tw-ring-opacity: 0.5;
+      }
+      *,
+      ::before,
+      ::after {
+        box-sizing: border-box;
+        border-width: 0;
+        border-style: solid;
+        border-color: #e5e7eb;
+      }
+      ::before,
+      ::after {
+        --tw-content: "";
+      }
+      html {
+        line-height: 1.5;
+        -webkit-text-size-adjust: 100%;
+        -moz-tab-size: 4;
+        tab-size: 4;
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          Arial,
+          "Noto Sans",
+          sans-serif,
+          "Apple Color Emoji",
+          "Segoe UI Emoji",
+          "Segoe UI Symbol",
+          "Noto Color Emoji";
+        font-feature-settings: normal;
+      }
+      body {
+        margin: 0;
+        line-height: inherit;
+      }
+      hr {
+        height: 0;
+        color: inherit;
+        border-top-width: 1px;
+      }
+      abbr:where([title]) {
+        text-decoration: underline dotted;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-size: inherit;
+        font-weight: inherit;
+      }
+      a {
+        color: inherit;
+        text-decoration: inherit;
+      }
+      b,
+      strong {
+        font-weight: bolder;
+      }
+      code,
+      kbd,
+      samp,
+      pre {
+        font-family:
+          ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-feature-settings: normal;
+        font-size: 1em;
+      }
+      small {
+        font-size: 80%;
+      }
+      sub,
+      sup {
+        font-size: 75%;
+        line-height: 0;
+        position: relative;
+        vertical-align: baseline;
+      }
+      sub {
+        bottom: -0.25em;
+      }
+      sup {
+        top: -0.5em;
+      }
+      table {
+        text-indent: 0;
+        border-color: inherit;
+        border-collapse: collapse;
+      }
+      button,
+      input,
+      optgroup,
+      select,
+      textarea {
+        font-family: inherit;
+        font-size: 100%;
+        line-height: inherit;
+        color: inherit;
+        margin: 0;
+        padding: 0;
+      }
+      button,
+      select {
+        text-transform: none;
+      }
+      button,
+      [type="button"],
+      [type="reset"],
+      [type="submit"] {
+        -webkit-appearance: button;
+        background-color: transparent;
+        background-image: none;
+      }
+      :-moz-focusring {
+        outline: auto;
+      }
+      :-moz-ui-invalid {
+        box-shadow: none;
+      }
+      progress {
+        vertical-align: baseline;
+      }
+      ::-webkit-inner-spin-button,
+      ::-webkit-outer-spin-button {
+        height: auto;
+      }
+      [type="search"] {
+        -webkit-appearance: textfield;
+        outline-offset: -2px;
+      }
+      ::-webkit-search-decoration {
+        -webkit-appearance: none;
+      }
+      ::-webkit-file-upload-button {
+        -webkit-appearance: button;
+        font: inherit;
+      }
+      summary {
+        display: list-item;
+      }
+      blockquote,
+      dl,
+      dd,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      hr,
+      figure,
+      p,
+      pre {
+        margin: 0;
+      }
+      fieldset {
+        margin: 0;
+        padding: 0;
+      }
+      legend {
+        padding: 0;
+      }
+      ol,
+      ul,
+      menu {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      textarea {
+        resize: vertical;
+      }
+      input::placeholder,
+      textarea::placeholder {
+        opacity: 1;
+        color: #9ca3af;
+      }
+      button,
+      [role="button"] {
+        cursor: pointer;
+      }
+      :disabled {
+        cursor: default;
+      }
+      img,
+      svg,
+      video,
+      canvas,
+      audio,
+      iframe,
+      embed,
+      object {
+        display: block;
+        vertical-align: middle;
+      }
+      img,
+      video {
+        max-width: 100%;
+        height: auto;
+      }
+      [hidden] {
+        display: none;
+      }
+      .text-black {
+        --tw-text-opacity: 1;
+        color: rgba(0, 0, 0, var(--tw-text-opacity));
+      }
+      .text-blue-500 {
+        --tw-text-opacity: 1;
+        color: rgba(59, 130, 246, var(--tw-text-opacity));
+      }
+      .text-green-600 { color: #38a169; }
+      .shadow-sm {
+        --tw-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+        box-shadow:
+          var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      }
+      .block {
+        display: block;
+      }
+      .container {
+        width: 100%;
+      }
+      .m-0 {
+        margin: 0px;
+      }
+      .p-2 {
+        padding: 0.5rem;
+      }
+      .w-full {
+        width: 100%;
+      }
+      .bg-gray-100 {
+        --tw-bg-opacity: 1;
+        background-color: rgba(243, 244, 246, var(--tw-bg-opacity));
+      }
+      .bg-white {
+        --tw-bg-opacity: 1;
+        background-color: rgba(255, 255, 255, var(--tw-bg-opacity));
+      }
+      .border-gray-300 {
+        --tw-border-opacity: 1;
+        border-color: rgba(209, 213, 219, var(--tw-border-opacity));
+      }
+      .mx-auto {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .px-4 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+      .py-2 {
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+      }
+      .py-4 {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+      }
+      .py-8 {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+      }
+      .text-2xl {
+        font-size: 1.5rem;
+        line-height: 2rem;
+      }
+      .text-3xl {
+        font-size: 1.875rem;
+        line-height: 2.25rem;
+      }
+      .text-4xl {
+        font-size: 2.25rem;
+        line-height: 2.5rem;
+      }
+      .text-5xl {
+        font-size: 3rem;
+        line-height: 1;
+      }
+      .border-2 {
+        border-width: 2px;
+      }
+      .font-bold {
+        font-weight: 700;
+      }
+      .mt-1 {
+        margin-top: 0.25rem;
+      }
+      .list-disc {
+        list-style-type: disc;
+      }
+      .list-inside {
+        list-style-position: inside;
+      }
+      .rounded-md {
+        border-radius: 0.375rem;
+      }
+      .underline {
+        text-decoration-line: underline;
+      }
+      .focus\:text-black:focus {
+        --tw-text-opacity: 1;
+        color: rgba(0, 0, 0, var(--tw-text-opacity));
+      }
+      .focus\:ring:focus {
+        --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0
+          var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+        --tw-ring-shadow: var(--tw-ring-inset) 0 0 0
+          calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+        box-shadow:
+          var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      }
+      .focus\:ring-0:focus {
+        --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0
+          var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+        --tw-ring-shadow: var(--tw-ring-inset) 0 0 0
+          calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+        box-shadow:
+          var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      }
+      .focus\:bg-white:focus {
+        --tw-bg-opacity: 1;
+        background-color: rgba(255, 255, 255, var(--tw-bg-opacity));
+      }
+      .focus\:border-indigo-300:focus {
+        --tw-border-opacity: 1;
+        border-color: rgba(165, 180, 252, var(--tw-border-opacity));
+      }
+      .focus\:outline-offset-4:focus {
+        outline-offset: 4px;
+      }
+      .focus\:ring-indigo-200:focus {
+        --tw-ring-opacity: 0.5;
+        --tw-ring-color: rgba(199, 210, 254, var(--tw-ring-opacity));
+      }
+      .focus\:ring-opacity-50:focus {
+        --tw-ring-opacity: 0.5;
+      }
+      @media (min-width: 640px) {
+        .container {
+          max-width: 640px;
+        }
+      }
+      @media (min-width: 768px) {
+        .container {
+          max-width: 768px;
+        }
+      }
+      @media (min-width: 1024px) {
+        .container {
+          max-width: 1024px;
+        }
+      }
+      @media (min-width: 1280px) {
+        .container {
+          max-width: 1280px;
+        }
+      }
+      @media (min-width: 1536px) {
+        .container {
+          max-width: 1536px;
+        }
+      }
+      @media (min-width: 1280px) {
+        .xl\:px-96 {
+          padding-left: 24rem;
+          padding-right: 24rem;
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        .dark\:text-black {
+          --tw-text-opacity: 1;
+          color: rgba(0, 0, 0, var(--tw-text-opacity));
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        .dark\:text-white {
+          --tw-text-opacity: 1;
+          color: rgba(255, 255, 255, var(--tw-text-opacity));
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        .dark\:bg-gray-700 {
+          --tw-bg-opacity: 1;
+          background-color: rgba(55, 65, 81, var(--tw-bg-opacity));
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        .dark\:bg-gray-900 {
+          --tw-bg-opacity: 1;
+          background-color: rgba(17, 24, 39, var(--tw-bg-opacity));
+        }
+      }
+    </style>
+  </head>
+  <body class="text-black m-0 bg-white dark:text-white dark:bg-gray-900">
+    <div class="container mx-auto px-4 py-8 xl:px-96">
+      {{ if .Message }}
+      <h1 class="text-green-600 text-4xl font-bold py-4">{{ .Message }}</h1>
+      {{ end }}
+      <h1 class="text-5xl font-bold">Minecraft Leaderboard Request Form</h1>
+      <div class="py-4"></div>
+      <div>
+        <h2 class="text-4xl font-bold">Rules</h2>
+        The game request form is used only for requests for new games, maps,
+        minigames, servers, and more that do not exist on the site. By
+        requesting a game, you will be added as a moderator for the game if it
+        is accepted. Moderators for each game are expected to verify runs
+        submitted by users following the
+        <a
+          href="https://www.speedrun.com/moderationrules"
+          target="_blank"
+          class="focus:outline-solid text-blue-500 rounded-md underline focus:border-indigo-300 focus:outline-offset-4"
+          >Moderation Rules</a
+        >. In addition, they are required to set up rules and categories; if a
+        game is not set up within txo weeks, it is automatically flagged for
+        deletion. Leaderboards should be viewed as owned by the community and
+        curated by the moderators. A user who requests a leaderboard does not
+        own the leaderboard.
+        <div class="py-4"></div>
+        For your request, we require a video of a full-game run played by you.
+        We strongly prefer such a run is not a segmented run, and may reject
+        requests if they are segmented runs. If a game is heavily based on
+        Individual Levels and does not really feature a full-game run, a
+        playlist of an overwhelming majority of the IL&apos;s for the game is
+        acceptable. Submissions which do not meet this criteria will be rejected
+        without being considered.
+        <div class="py-4"></div>
+        We require your SR.C account to be at least 7 days old before you are
+        able to submit a game request. We require moderators to have at least 2
+        social media accounts attached to their account such as Discord,
+        Twitter, Twitch, etc. If you have one or no contact methods at all
+        attached to your profile, your request will be automatically rejected.
+        Please provide the correct spelling and capitalization of the game name
+        as it is officially known. If the game name is identical to one already
+        existing on the site, please include an identifier to differentiate it -
+        as game names and game URL&apos;s must be unique - and explain the
+        difference in the &quot;Additional Notes&quot; field. The
+        &quot;Additional Notes&quot; field is incredibly useful for explaining
+        the game and the speedrun to us. Including information about the game
+        and the speedrun will help us understand it further. In addition to
+        information about the game and the run, examples of other categories
+        (and additional videos) can be useful to us. This field is also useful
+        to explain difference betxeen the game you are submitting and games that
+        already exist on the site, in the case that your game is similar to
+        others existing or shares a name with others existing. Please review the
+        <a
+          href="https://www.speedrun.com/gamerequestrules"
+          target="_blank"
+          class="focus:outline-solid text-blue-500 rounded-md underline focus:border-indigo-300 focus:outline-offset-4"
+          >Detailed Game Request Rules</a
+        >
+        and
+        <a
+          href="https://www.speedrun.com/moderationrules"
+          target="_blank"
+          class="focus:outline-solid text-blue-500 rounded-md underline focus:border-indigo-300 focus:outline-offset-4"
+          >Moderation Rules</a
+        >
+        for additional information. Note that you cannot change your game
+        request after submission, so if you need to make changes submit a new
+        request.
+        <div class="py-4"></div>
+        <h3 class="text-3xl font-bold">What We Do Not Accept</h3>
+        At this time, we are not adding the following:
+        <div class="py-4"></div>
+        <ul class="list-disc list-inside">
+          <li>
+            <a
+              href="https://scratch.mit.edu/"
+              target="_blank"
+              class="focus:outline-solid text-blue-500 rounded-md underline focus:border-indigo-300 focus:outline-offset-4"
+              >Scratch Games</a
+            >
+          </li>
+          <li>Unofficial/Extra Category Extensions</li>
+          <li>Short/Trivial Games</li>
+          <li>Generic Puzzle Games</li>
+          <li>Generic Typing Games</li>
+          <li>Geography Games</li>
+          <li>Vocabulary/Math and other Educational Games Quiz Games</li>
+          <li>
+            Generic Sudoku Solvers/Minesweeper Remakes/Rubik&apos;s Cube
+            Solvers/etc.
+          </li>
+          <li>Visual Novels/Interactive Movies</li>
+          <li>PvP-Related Activities</li>
+          <li>High-Score Based Submissions</li>
+          <li>Non-Video-Game Activities</li>
+        </ul>
+        <div class="py-4"></div>
+        We may make an exception for notable commercial releases of otherwise
+        generic concepts.
+        <div class="py-4"></div>
+        <h3 class="text-3xl font-bold">Additional Information</h3>
+        Requests are checked manually by site staff. It may take a couple weeks
+        for us to process your request - how long it takes depends on how many
+        requests are in the queue and staff availability. Note that it may take
+        longer for us to handle requests if there are real-life events
+        occurring, such as major marathons or other factors.
+        <div class="py-4"></div>
+        You will get a site notification once your request has been processed if
+        your game was accepted telling you that you were added as a moderator.
+        Congratulations! If it was rejected, a moderator will reach to you on
+        speedrun.com or discord with the reason. If your request was rejected
+        for a specific reason that can be fixed, feel free to resubmit once you
+        have fixed the issues we raised or tell the moderator who got in touch
+        about the changes and they will help sort it out.
+        <div class="py-4"></div>
+        If you have questions, please refer to the
+        <a
+          href="https://www.speedrun.com/gamerequestrules"
+          target="_blank"
+          class="focus:outline-solid text-blue-500 rounded-md underline focus:border-indigo-300 focus:outline-offset-4"
+          >Game Request Rules</a
+        >
+        as most things are fully described there
+      </div>
+      <div class="py-4"></div>
+      <form action="/" method="POST">
+        <label class="block text-2xl font-bold" htmlFor="edition"
+          >Minecraft Edition<select
+            id="edition"
+            name="edition"
+            required="true"
+            class="shadow-sm focus:ring block p-2 w-full bg-gray-100 border-gray-300 border-2 mt-1 rounded-md focus:border-indigo-300 focus:ring-indigo-200 focus:ring-opacity-50 dark:bg-gray-700"
+          >
+            Edition
+            {{ if .Config.Bedrock }}
+            <option value="bedrock" selected="selected">Bedrock Edition</option>
+            {{ end }}
+            {{ if .Config.Other }}
+            <option value="other">Other</option>
+            {{ end }}
+            {{ if .Config.Java }}
+            <option value="java">Java Edition</option>
+            {{ end }}
+          </select></label
+        >
+        <div class="py-4"></div>
+        <label class="block text-2xl font-bold" htmlFor="game"
+          >Game/Map name<input
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+            required="true"
+            maxlength="1024"
+            name="game"
+            id="game"
+            type="text" /></label
+        ><label class="block text-2xl font-bold" htmlFor="releasedate"
+          >Release Date in any region<input
+            pattern="\d{4}-\d{2}-\d{2}"
+            class="focus:ring-0 text-black block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:text-white dark:bg-gray-700"
+            required="true"
+            name="releasedate"
+            id="releasedate"
+            type="date" /></label
+        ><label class="block text-2xl font-bold" htmlFor="website"
+          >Download/Website link<input
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+            required="true"
+            maxlength="1024"
+            name="website"
+            id="website"
+            type="text" /></label
+        ><label class="block text-2xl font-bold" htmlFor="rules"
+          >Proposed categories and rules<textarea
+            id="rules"
+            name="rules"
+            maxlength="1024"
+            placeholder="When timing starts/ends Additional restrictions"
+            required="true"
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+          ></textarea></label
+        ><label class="block text-2xl font-bold" htmlFor="video"
+          >Video of a completed run<input
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+            required="true"
+            maxlength="1024"
+            name="video"
+            id="video"
+            type="text" /></label
+        ><label class="block text-2xl font-bold" htmlFor="author"
+          >Your discord tag and/or speedrun.com username or other ways to
+          contact you.<input
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+            required="true"
+            maxlength="1024"
+            name="author"
+            id="author"
+            type="text" /></label
+        ><label class="block text-2xl font-bold" htmlFor="aboutme"
+          >A bit about yourself<textarea
+            id="aboutme"
+            name="aboutme"
+            maxlength="1024"
+            placeholder="A message about yourself. "
+            required="true"
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+          ></textarea></label
+        ><label class="block text-2xl font-bold" htmlFor="notes"
+          >Additional notes<textarea
+            id="notes"
+            name="notes"
+            maxlength="1024"
+            placeholder="No additional notes provided"
+            required="true"
+            class="focus:ring-0 block p-2 w-full bg-gray-100 border-2 mt-1 rounded-md focus:text-black focus:bg-white focus:border-indigo-300 dark:bg-gray-700"
+          ></textarea>
+        </label>
+        <div class="py-4"></div>
+        <button
+          class="bg-gray-100 px-4 py-2 rounded-md dark:text-black"
+          type="submit"
+        >
+          Submit
+        </button>
+      </form>
+      <script>
+        if (window.history.replaceState) {
+          window.history.replaceState(null, null, window.location.href);
+        }
+      </script>
+    </div>
+  </body>
+</html>
