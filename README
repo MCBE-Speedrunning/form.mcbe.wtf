@@ -15,7 +15,7 @@ Configuration
 -------------
 
 There are 3 environmental variables that the program takes which correspond to
-discord webhook links.
+discord webhook links, and one `ADDR` to specify what address to listen to.
 
 All values are meant to be private
 
@@ -25,6 +25,7 @@ Under development a `.env` file can be created containing the following entries:
 BEDROCK="https://discord.com/api/webhooks/"
 OTHER="https://discord.com/api/webhooks/"
 JAVA="https://discord.com/api/webhooks/"
+ADDR=":8000"
 ```
 
 Replace as needed.
@@ -38,6 +39,8 @@ $ go run   .                     # Run it directly
 $ guix build -f guix.scm         # Build it with guix
 $ guix shell -f guix.scm -- main # Run it with guix
 ```
+
+This will result in a binary named `form.mcbe.wtf`.
 
 Historical
 ----------

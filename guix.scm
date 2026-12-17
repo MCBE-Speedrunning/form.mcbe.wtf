@@ -17,7 +17,7 @@
   (arguments
    (list
     #:install-source? #f
-    #:import-path "main"))
+    #:import-path "form.mcbe.wtf"))
   (home-page "https://form.mcbe.wtf/")
   (synopsis "Handle game requests for minecraft speedrun series")
   (description
