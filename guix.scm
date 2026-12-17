@@ -9,7 +9,7 @@
 
 (package
   (name "form.mcbe.wtf")
-  (version "0.0.0")
+  (version "0.1.0")
   (source
    (local-file (dirname (current-filename))
                #:recursive? #t))
