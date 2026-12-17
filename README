@@ -1,0 +1,49 @@
+Game-Requests
+=============
+
+Game-Requests is the site that is hosted on
+[form.mcbe.wtf](https://form.mcbe.wtf/).
+
+The main features are:
+
+1. Get game, map, and server requests from interested runners
+2. Post the request on a discord channel
+
+This is achieved through basic a css form design and a webhook.
+
+Configuration
+-------------
+
+There are 3 environmental variables that the program takes which correspond to
+discord webhook links.
+
+All values are meant to be private
+
+Under development a `.env` file can be created containing the following entries:
+
+```sh
+BEDROCK="https://discord.com/api/webhooks/"
+OTHER="https://discord.com/api/webhooks/"
+JAVA="https://discord.com/api/webhooks/"
+```
+
+Replace as needed.
+
+Build
+-----
+
+```sh
+$ go build .                     # Build a binary
+$ go run   .                     # Run it directly
+$ guix build -f guix.scm         # Build it with guix
+$ guix shell -f guix.scm -- main # Run it with guix
+```
+
+Historical
+----------
+
+This is a re-write of
+[the deno written version](https://github.com/MCBE-Speedrunning/game-requests-serverless).
+
+Which is a re-write of
+[the node written version](https://github.com/MCBE-Speedrunning/Game-Requests).

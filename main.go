@@ -17,7 +17,7 @@ import (
 
 type Page struct {
 	Message string
-	Config Config
+	Config  Config
 }
 
 //go:embed public/**
@@ -316,7 +316,11 @@ func submitForm(game *Game) error {
 }
 
 func index(w http.ResponseWriter, r *http.Request) {
-	renderTemplate(w, "index.html", &Page{Config: config})
+	if r.Method == "POST" {
+		submit(w, r)
+	} else {
+		renderTemplate(w, "index.html", &Page{Config: config})
+	}
 }
 
 func submit(w http.ResponseWriter, r *http.Request) {
@@ -347,16 +351,13 @@ func submit(w http.ResponseWriter, r *http.Request) {
 
 func main() {
 	var err error
-
+	addr, _ := os.LookupEnv("ADDR")
 	mux := http.NewServeMux()
-
-	mux.HandleFunc("POST /", submit)
-	mux.HandleFunc("GET /{$}", index)
-	mux.Handle("GET /", http.FileServerFS(content))
+	mux.HandleFunc("/", index)
 
 	s := http.Server{
 		Handler: mux,
-		Addr:    ":8080",
+		Addr:    addr,
 	}
 
 	err = s.ListenAndServe()
