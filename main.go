@@ -168,10 +168,13 @@ func isEmpty(s string) bool {
 
 func parseGame(body url.Values) (*Game, error) {
 	var err error
+	if !validateGameRequestBody(body) {
+		return nil, errors.New("Missing required fields")
+	}
 	var releasedate time.Time
 	var releasedateString string = body.Get("releasedate")
 	var edition string = body.Get("edition")
-	var name string = body.Get("name")
+	var game string = body.Get("game")
 	var website string = body.Get("website")
 	var video string = body.Get("video")
 	var rules string = body.Get("rules")
@@ -179,8 +182,8 @@ func parseGame(body url.Values) (*Game, error) {
 	var notes string = body.Get("notes")
 	var author string = body.Get("author")
 
-	if isEmpty(name) {
-		name = "No game/map provided"
+	if isEmpty(game) {
+		game = "No game/map provided"
 	}
 
 	if isEmpty(website) {
@@ -225,7 +228,7 @@ func parseGame(body url.Values) (*Game, error) {
 
 	return &Game{
 		Edition:     edition,
-		Name:        name,
+		Name:        game,
 		Website:     website,
 		Video:       video,
 		Rules:       rules,
@@ -316,6 +319,7 @@ func submitForm(game *Game) error {
 }
 
 func index(w http.ResponseWriter, r *http.Request) {
+	addSecurityHeaders(w.Header());
 	if r.Method == "POST" {
 		submit(w, r)
 	} else {
